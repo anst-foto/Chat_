@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Chat.Server/Chat.Server.csproj" />
+  <Project Path="Chat_.Client.Console/Chat_.Client.Console.csproj" />
+  <Project Path="Chat_.Lib/Chat_.Lib.csproj" />
+</Solution>
